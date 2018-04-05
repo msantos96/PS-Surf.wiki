@@ -2,4 +2,4 @@ Welcome to the PS-Surf project!
 
 
 
-![Logo](http://www.freepngimg.com/save/18081-surfing-picture/494x355)
+![Logo](http://www.clker.com/cliparts/6/W/f/i/F/v/blue-wave-th.png)
