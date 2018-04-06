@@ -9,8 +9,47 @@ For storage we have chosen a non relational database, MongoDB, which offer the f
 * Horizontally scalable (add more servers, i.e Sharding).
 * MongoDB is faster than traditional database systems.
 
-![Model](https://raw.githubusercontent.com/msantos96/PS-Surf/master/iWannaSurfApi/Untitled%20Diagram.xml)
 
+```json
+let Interval = {
+    min: Number,
+    max: Number
+}
+
+let model = new Schema({
+    identification: {
+        name: String,
+        api_id: Number,
+        lat: String,
+        lon: String
+    },
+    swell: {
+        unit: String,
+        minBreak: Interval,
+        primary: {
+            height: Interval,
+            period: Interval,
+            direction: Interval,
+            compassDirection: [String]
+        }
+    },
+    wind: {
+        speed: Interval,
+        direction: Interval,
+        chill: String,
+        gusts: String,
+        compassDirection: [String],
+        unit: String
+    },
+    condition: {
+        pressure: String,
+        temperature: String,
+        weather: String,
+        unitPressure: String,
+        unitTemp: String
+    }
+})
+```
 
 
 
