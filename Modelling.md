@@ -9,7 +9,7 @@ For storage we have chosen a non relational database, MongoDB, which offer the f
 * Horizontally scalable (add more servers, i.e Sharding).
 * MongoDB is faster than traditional database systems.
 
-
+![Model](https://raw.githubusercontent.com/msantos96/PS-Surf/master/iWannaSurfApi/Untitled%20Diagram.xml)
 
 
 
