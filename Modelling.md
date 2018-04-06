@@ -9,6 +9,7 @@ For storage we have chosen a non relational database, MongoDB, which offer the f
 * Horizontally scalable (add more servers, i.e Sharding).
 * MongoDB is faster than traditional database systems.
 
+The Database follows the following model/schema:
 
 ```javascript
 let Interval = {
