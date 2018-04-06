@@ -10,7 +10,7 @@ For storage we have chosen a non relational database, MongoDB, which offer the f
 * MongoDB is faster than traditional database systems.
 
 
-```json
+```javascript
 let Interval = {
     min: Number,
     max: Number
