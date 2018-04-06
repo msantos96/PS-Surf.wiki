@@ -52,6 +52,11 @@ let model = new Schema({
 })
 ```
 
+The database initially will have all spots supported but only the structure of 
+```
+model.identification
+```
+shall be filled with information, the rest of the fields/structures are to be filled by users with information based on each spot's best conditions. This feature is supported by the mobile application itself, where any user can offer an input.
 
 
 
