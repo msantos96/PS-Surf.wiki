@@ -25,29 +25,15 @@ let model = new Schema({
         lon: String
     },
     swell: {
-        unit: String,
-        minBreak: Interval,
-        primary: {
-            height: Interval,
-            period: Interval,
-            direction: Interval,
-            compassDirection: [String]
-        }
+        height: Interval,           /* Swell wave height in metres */
+        period: Interval,           /* Swell period in seconds */
+        direction: Interval,        /* Swell Direction in degree */
+        compassDirection: [String], /* Compass Direction for Swell, 16-point compass */
     },
     wind: {
-        speed: Interval,
-        direction: Interval,
-        chill: String,
-        gusts: String,
-        compassDirection: [String],
-        unit: String
-    },
-    condition: {
-        pressure: String,
-        temperature: String,
-        weather: String,
-        unitPressure: String,
-        unitTemp: String
+        speed: Interval,            /* Wind speed in kmh*/
+        direction: Interval,        /* Wind direction in degrees */
+        compassDirection: [String]  /* Compass Direction for Wind, 16-point compass */
     }
 })
 ```
