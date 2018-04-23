@@ -6,6 +6,8 @@ This allows the following advantages:
 * Being an open source it has a big repository of good-to-go tools and modules, backed by NPM. NPM offers several modules that increases productivity and removes the necessity to reinvent the wheel.
 * Real time applications (such as this API) beneficts from its event-driven architecture.
 
+This decoupling allows the Android application to act independant of the implementation, and allows future changes to the algorithm or database related changes to have little to no impact on the Application, hence it will not need to update. Also provides the advantage to supported other applications if needed (i.e iOS, Windows, Web, etc.).
+
 ## Supported API operations
 ```
 GET /suggest?lat={latitue}&lon={longitude}&radius={radius_in_km}
