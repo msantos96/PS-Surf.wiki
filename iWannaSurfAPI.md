@@ -12,3 +12,43 @@ This decoupling allows the Android application to act independant of the impleme
 ```
 GET /suggest?lat={latitue}&lon={longitude}&radius={radius_in_km}
 ```
+Which has the following response type
+```javascript
+let apiResponse = new Schema({
+    dbSpot: {
+        // Data saved in our DataBase, follows model.
+        identification: {
+            name: String,
+            api_id: Number,
+            lat: String,
+            lon: String
+        }
+    },
+    apiSpot: {
+        maxTemp: Number,                                    /* Maximum temperature in degrees celsius */
+        mixTemp: Number,                                    /* Minimum temperature in degrees celsius */
+        data: {
+            swell: {
+                height: Number,                             /* Height in metres */ 
+                period: Number,                             /* Period in Seconds */
+                direction: Number,                          /* Swell direction in degrees 0-360 */
+                compassDirection: String                    /* Swell direction in 16-point compass i.e NNW */
+            },
+            wind: {
+                speed: Number,                              /* Wind Speed in km/h */
+                direction: Number,                          /* Wind Direction i degrees 0-360 */
+                compassDirection: String                    /* Compass direction in 16-point compass */
+            },
+            weather: {
+                desc: String,                               /* Weather description */
+                precipitation: Number,                      /* Precipitation in mm */
+                humidity: Number,                           /* Humidity */
+                feelsLike: Number,                          /* Feels like temperature in degree celsius */
+                windChill: Number,                          /* Wind chill in degrees celsius */ 
+                windGusts: Number,                          /* Wind gust in km/h */
+                waterTemp: Number                           /* Water temperature in degrees celsius */
+            }
+        }
+    }
+})
+```
