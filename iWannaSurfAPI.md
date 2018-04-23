@@ -1,0 +1,1 @@
+The Android application is backed by an API, that provides the relevant data for the application. The main use of this API is to receive a location and max radius in km, and with this information it returns a list of surf spots ordered by relevancy and best conditions for surfing, for the current moment.
