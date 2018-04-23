@@ -9,4 +9,4 @@ This allows the following advantages:
 ## Supported API operations
 ```
 GET /suggest?lat={latitue}&lon={longitude}&radius={radius_in_km}
-´´´
+```
