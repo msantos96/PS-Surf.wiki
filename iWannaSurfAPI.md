@@ -4,3 +4,4 @@ The API is a REST API, implemented in [NodeJS](https://nodejs.org/) on top of th
 This allows the following advantages:
 * It is fast - It runs on [Google's V8 Engine](https://developers.google.com/v8/), which is an open-source JavaScript engine written in C++.
 * Being an open source it has a big repository of good-to-go tools and modules, backed by NPM. NPM offers several modules that increases productivity and removes the necessity to reinvent the wheel.
+* Real time applications (such as this API) beneficts from its event-driven architecture.
