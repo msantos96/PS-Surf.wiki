@@ -8,7 +8,8 @@ This allows the following advantages:
 
 This decoupling allows the Android application to act independant of the implementation, and allows future changes to the algorithm or database related changes to have little to no impact on the Application, hence it will not need to update. Also provides the advantage to supported other applications if needed (i.e iOS, Windows, Web, etc.).
 
-## Supported API operations
+# Supported API operations
+### Suggest best Spot for a given location and radius
 ```
 GET /suggest?lat={latitue}&lon={longitude}&radius={radius_in_km}
 ```
