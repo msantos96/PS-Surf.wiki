@@ -1,7 +1,5 @@
 ## PS - iWannaSurf
 
-Search surf spot app.
-
 [iWannaSurfApp](./iWannaSurfApp)
 
 [iWannaSurfApi](./iWannaSurfApi)
