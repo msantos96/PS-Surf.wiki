@@ -3,7 +3,7 @@
 Search surf spot app.
 
 ### iWannaSurfApp
-[Dto's](/Dto's)
+[Dto's](./Dto's)
 
 ### iWannaSurfApi
 
