@@ -13,7 +13,7 @@ In the settings activity the user can change his preferences such as:
 * Location Sharing Permissions
 
 ## Dto's
-![Dto](./PS-Surf/blob/master/Dto.png)
+![Dto](./../PS-Surf/blob/master/Dto.png)
 
 ## Architecture
 
