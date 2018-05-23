@@ -15,9 +15,6 @@ In the settings activity the user can change his preferences such as:
 ## Dto's
 ![Dto](http://www.clker.com/cliparts/3/4/9/7/15270833881787745183dto.hi.png)
 
-![Dt](http://www.clker.com/cliparts/3/4/9/7/15270833881787745183dto.thumb.png)
-
-
 ## Architecture
 
 ## Design Pattern
