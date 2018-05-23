@@ -13,6 +13,10 @@ In the settings activity the user can change his preferences such as:
 * Location Sharing Permissions
 
 ## Dto's
+![Dto](../../../../PS-Surf/blob/master/Dto.png)
+
+
+/PS-Surf/wiki/iWannaSurfApp/_edit
 
 ## Architecture
 
