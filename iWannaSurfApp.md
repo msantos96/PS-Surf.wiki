@@ -1,3 +1,5 @@
+To make the android application the language we choose was kotlin...
+
 The application is consisted by three activities:
 * MainActivity
 * SettingsActivity
