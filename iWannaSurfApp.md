@@ -1,4 +1,4 @@
-The application is consisted in three activities:
+The application is consisted by three activities:
 * MainActivity
 * SettingsActivity
 * SpotInfoActivity
