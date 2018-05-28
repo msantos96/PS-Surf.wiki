@@ -1,4 +1,4 @@
-The application is divided in three activities:
+The application is consisted in three activities:
 * MainActivity
 * SettingsActivity
 * SpotInfoActivity
