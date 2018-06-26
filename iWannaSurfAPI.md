@@ -118,7 +118,7 @@ Spot <=> Create and update request body parameters
         compassDirection: body.windCompassDirection
     }
 }
-
+```
 ```
 POST /api/spot/delete
 ```
