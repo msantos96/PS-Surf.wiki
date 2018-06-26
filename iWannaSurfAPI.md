@@ -58,14 +58,12 @@ let apiResponse = new Schema({
 ```
 POST /api/user/login?username={username}&password={password}
 ```
-
-Example:
-```
-POST /api/user/login?username=Alo&password=Alo12345
-```
-
 ```
 GET /api/user/logout
+```
+Login example:
+```
+POST /api/user/login?username=Alo&password=Alo12345
 ```
 
 ### Create, delete and update spots
