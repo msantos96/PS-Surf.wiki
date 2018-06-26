@@ -11,7 +11,7 @@ This decoupling allows the Android application to act independant of the impleme
 # Supported API operations
 ### Suggest best Spot for a given location and radius
 ```
-GET /suggest?lat={latitue}&lon={longitude}&radius={radius_in_km}
+GET /api/suggest?lat={latitue}&lon={longitude}&radius={radius_in_km}
 ```
 Which has the following response type
 ```javascript
@@ -53,3 +53,68 @@ let apiResponse = new Schema({
     }
 })
 ```
+
+### Log in and out
+```
+POST /api/user/login?username={username}&password={password}
+```
+
+Example:
+```
+POST /api/user/login?username=Alo&password=Alo12345
+```
+
+```
+GET /api/user/logout
+```
+
+### Create, delete and update spots
+```
+POST /api/spot/create
+```
+
+Spot <=> Request body parameters:
+```
+{
+    identification: {
+        lat: body.lat,
+        lon: body.lon,
+        name: body.name
+    },
+    additionalInfo: {
+        realLat: body.realLat,
+        realLon: body.realLon,
+        thumbsUp: body.thumbsUp,
+        thumbsDown: body.thumbsDown,
+        crowd: {
+           weekDays: body.weekDays,
+           weekEnds: body.weekEnds
+        }
+    },
+    swell: {
+        height: {
+            min: body.minHeight,
+            max: body.maxHeight
+        },
+        period: {
+            min: body.minPeriod,
+            max: body.maxPeriod
+        },
+        direction: {
+            min: body.minSwellDirection,
+            max: body.maxSwellDirection
+        },
+        compassDirection: body.swellCompassDirection,
+    },
+    wind: {
+        speed: {
+            min: body.minSpeed,
+            max: body.maxSpeed
+        },
+        direction: {
+            min: body.minWindDirection,
+            max: body.maxWindDirection
+        },
+        compassDirection: body.windCompassDirection
+    }
+}
