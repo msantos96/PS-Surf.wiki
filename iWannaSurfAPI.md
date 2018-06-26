@@ -70,8 +70,10 @@ POST /api/user/login?username=Alo&password=Alo12345
 ```
 POST /api/spot/create
 ```
-
-Spot <=> Request body parameters:
+```
+POST /api/spot/update
+```
+Spot <=> Create and update request body parameters
 ```
 {
     identification: {
@@ -116,3 +118,11 @@ Spot <=> Request body parameters:
         compassDirection: body.windCompassDirection
     }
 }
+
+```
+POST /api/spot/delete
+```
+Spot <=> Request body parameters:
+```
+_id : body.id
+```
